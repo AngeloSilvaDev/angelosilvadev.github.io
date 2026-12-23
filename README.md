@@ -1,2 +1,5 @@
-# prolx368.github.io
-Angelo Lucas — Cybersecurity, IT Support and personal technology portfolio
+# Angelo Lucas | Cybersecurity Portfolio
+
+Personal portfolio showcasing cybersecurity projects, IT support experience, skills, education, and contact information. The site is static, with Portuguese, English, and Spanish versions.
+
+Visit: https://prolx368.github.io/
